@@ -33,6 +33,7 @@ in
       ./modules/sound.nix
       ./modules/xdg.nix
       ./modules/gdm.nix
+      ./modules/edid-override.nix
       #./modules/gnome.nix
       #./modules/kde.nix
       ./modules/hyprland.nix
@@ -191,7 +192,7 @@ in
   environment.sessionVariables.NAUTILUS_4_EXTENSION_DIR = "${config.system.path}/lib/nautilus/extensions-4";
 
   
-  system.stateVersion = "26.05";
+  system.stateVersion = "26.11";
   
   hardware.kawaiCA49 = {
     enable = true;

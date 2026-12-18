@@ -36,6 +36,7 @@ in
     "qtwebengine-5.15.19"
     "mbedtls-2.28.10"
     "electron-39.8.10" #EOL package, remove once all dependencies are updated
+    "cloud-hypervisor-53.1"
   ];
   
   # Defined Programs
@@ -74,6 +75,7 @@ in
     filezilla
     ffmpegthumbnailer
     zenity
+    yad
     imagemagick
 
     # SCREENSHOTS AND RECORDING #
@@ -172,10 +174,8 @@ in
     gnomeExtensions.appindicator
     pywalfox-native
     linux-wallpaperengine
-    libsForQt5.qt5ct
-    kdePackages.qt6ct
-    kdePackages.kio-extras
-    qt6.qtwebsockets
+    qtengine
+
 
     # UTILS #
     monitorets
@@ -245,12 +245,15 @@ in
     wordcraft
     soundcraft
     figcraft
+
+    # GAME DEV #
+    pkgs-unstable.godot
   ];
 
   # STEAM #
   programs.steam = {
     enable = true;
-    package = pkgs.millennium-steam;
+    package = pkgs-unstable.steamWithMillennium;
     #gamescopeSession.enable = true;
   };
   programs.gamemode.enable =  true;

@@ -35,6 +35,11 @@
   
   programs.lazyvim = {
     enable = true;
+    config = {
+      options = ''
+        vim.g.trouble_lualine = false
+      '';
+    };
       plugins = {
         base46 = ''
           return {

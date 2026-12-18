@@ -10,7 +10,6 @@
     };
     musnix.url = "github:musnix/musnix";
     affinity-nix.url = "github:mrshmllow/affinity-nix";
-    millennium.url = "github:SteamClientHomebrew/Millennium/next?dir=packages/nix";
     spicetify-nix.url = "github:Gerg-L/spicetify-nix";
     helium.url = "github:schembriaiden/helium-browser-nix-flake";
     artcraft.url = "github:Hy4ri/artcraft-flake";
@@ -43,7 +42,7 @@
   };
 
   outputs = { self, nixpkgs, nixpkgs-unstable, nix-flatpak, niri, musnix,
-              affinity-nix, millennium, spicetify-nix, helium,
+              affinity-nix, spicetify-nix, helium,
               artcraft, home-manager, dux-shell, nix-monitor, lazyvim, 
                ... } @inputs:
   let
@@ -57,7 +56,6 @@
         {
           nixpkgs.hostPlatform = system;
           nixpkgs.overlays = [
-            millennium.overlays.default
             artcraft.overlays.default
             affinity-nix.overlays.default
             helium.overlays.default
